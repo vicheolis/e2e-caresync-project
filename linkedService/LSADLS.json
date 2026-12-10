@@ -1,0 +1,10 @@
+{
+	"name": "LSADLS",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://ainae2ecareproject.dfs.core.windows.net/"
+		}
+	}
+}
